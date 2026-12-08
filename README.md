@@ -3,6 +3,7 @@
 Have you ever thought that your reaction time was better than a friend's but could never prove it? Well you are in for a surprise since this this game lets you play against a friend and see who really has the superior reaction time.
 But do not be overconfident because If your friend wins, they will most likely not let you forget about it... because it happened to me while testing this game:
 <img width="500" height="429" alt="Screenshot_20261208_095828" src="https://github.com/user-attachments/assets/1bb2a869-53e6-41ab-8f3e-322b396020d6" />
+
 Anyways, you are probably looking to install this app since you are on my github page lol.
 
 # Installation
