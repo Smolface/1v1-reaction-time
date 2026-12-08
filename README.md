@@ -9,7 +9,9 @@ Anyways, you are probably looking to install this app since you are on my github
 # Installation
 
 Windows (Untested)
+
 Download the EXE, find it in your downloads folder, double click it and play
 
 Linux
+
 Wine is required if you want to run the EXE file.
