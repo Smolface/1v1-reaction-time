@@ -10,7 +10,7 @@ Anyways, you are probably looking to install this app since you are on my github
 
 Windows (Untested)
 
-Download the [1v1ReactionTimeTester.exe](sha256:beca69169b8f5ab115e8771d1370ce34fc66796acb63b386a146c2b2315baf10) from the latest Release, and double click it and it should run in a terminal window.
+Download the 1v1ReactionTimeTester.exe from the latest Release, and double click it and it should run in a terminal window.
 
 Linux
 
