@@ -16,4 +16,4 @@ Download the 1v1ReactionTimeTester.exe from the latest Release, and double click
 Linux
 
 Wine is required if you want to run the EXE file.
-Download the 1v1ReactionTimeTester.exe from the latest Release, and double click it and it should run in a terminal window. If you do hot have wine, you can download RTT.cpp and rlutil.h and build them together and it should work.
+Download the 1v1ReactionTimeTester.exe from the latest Release, and double click it and it should run in a terminal window. If you do hot have wine, you can download RTT.cpp and rlutil.h and build them together in your IDE and it should work.
