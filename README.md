@@ -10,8 +10,9 @@ Anyways, you are probably looking to install this app since you are on my github
 
 Windows (Untested)
 
-Download the EXE, find it in your downloads folder, double click it and play
+Download the [1v1ReactionTimeTester.exe](sha256:beca69169b8f5ab115e8771d1370ce34fc66796acb63b386a146c2b2315baf10) from the latest Release, and double click it and it should run in a terminal window.
 
 Linux
 
 Wine is required if you want to run the EXE file.
+Download the 1v1ReactionTimeTester.exe from the latest Release, and double click it and it should run in a terminal window. If you do hot have wine, you can download RTT.cpp and rlutil.h and build them together and it should work.
